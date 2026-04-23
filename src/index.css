@@ -1,0 +1,117 @@
+:root {
+  --bg: #f6f7f5;
+  --surface: rgba(255, 255, 255, 0.86);
+  --surface-2: rgba(255, 255, 255, 1);
+  --text: #152019;
+  --muted: #5c6b61;
+  --border: rgba(21, 32, 25, 0.12);
+
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.05rem;
+  backdrop-filter: blur(10px);
+}
+
+.muted {
+  margin: 0;
+  color: var(--muted);
+}
+
+.form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  padding: 0.9rem 0.95rem;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+}
+
+.help {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.actions {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.buttonPrimary {
+  appearance: none;
+  border: 1px solid transparent;
+  background: #f2bdcd;
+  color: #152019;
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 0.95rem;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(242, 189, 205, 0.6);
+}
+
+.buttonPrimary:disabled {
+  opacity: 0.6;
+}
+
+.error {
+  margin: 0;
+  color: #7a1e2b;
+  font-weight: 700;
+  font-size: 0.9rem;
+}

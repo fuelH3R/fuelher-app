@@ -1,0 +1,11 @@
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.app__main {
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+}

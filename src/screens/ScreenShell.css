@@ -1,0 +1,31 @@
+.screen {
+  padding: 1.25rem 1rem 1rem;
+}
+
+.screen__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.screen__brand {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.screen__title {
+  margin: 0;
+  font-size: 1.55rem;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.screen__content {
+  display: grid;
+  gap: 0.75rem;
+}
